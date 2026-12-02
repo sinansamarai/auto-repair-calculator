@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auto Repair Cost Calculator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Auto Repair Cost Calculator</h1>
+    <p>Calculate the estimated cost of a vehicle repair.</p>
+    <form id="calculator">
+      <label for="hours">Labor hours</label>
+      <input id="hours" type="number" min="0" step="any" required placeholder="2">
+      <label for="rate">Hourly labor rate ($)</label>
+      <input id="rate" type="number" min="0" step="0.01" required placeholder="150">
+      <label for="parts">Parts cost ($)</label>
+      <input id="parts" type="number" min="0" step="0.01" required placeholder="200">
+      <button type="submit">Calculate total</button>
+      <section class="result" aria-live="polite">
+        <h2>Estimated repair cost</h2>
+        <output id="total">$0.00</output>
+      </section>
+      <button type="reset" class="reset">Reset</button>
+    </form>
+  </main>
+</body>
+</html>
